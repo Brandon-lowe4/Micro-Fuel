@@ -1,0 +1,141 @@
+@font-face {
+    font-family: "Poppins";
+    src: url('/assets/Fonts/Poppins/Poppins-Bold.ttf');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url('/assets/Fonts/Poppins/Poppins-SemiBold.ttf');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url('/assets/Fonts/Poppins/Poppins-Medium.ttf');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url('/assets/Fonts/Poppins/Poppins-Regular.ttf');
+    font-weight: 400;
+}
+
+
+@font-face {
+    font-family: "Comfortaa";
+    src: url('/assets/Fonts/Comfortaa/static/Comfortaa-Bold.ttf');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Comfortaa";
+    src: url('/assets/Fonts/Comfortaa/static/Comfortaa-Medium.ttf');
+    font-weight: 500;
+}
+
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EDE7B5;
+    margin: 0;
+    margin-left: 24px;
+    margin-right: 24px;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+h1 {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 45px;
+    color: black;
+    line-height: 58px;
+
+    margin: 0;
+}
+
+p {
+    font-family: 'Comfortaa';
+    font-weight: 700;
+    line-height: 30px;
+    color: #545454;
+    font-size: 20px;
+    margin: 0;
+}
+
+.highlight {
+    color: #FFAC1C;
+    font-weight: 600;
+}
+
+.logo-onboarding {
+    width: 339px;
+    height: 100%;
+    display: block;
+    margin: 0 auto;
+    padding-top: 20vh;
+}
+
+.hero-onboarding {
+    width: 430px;
+    display: block;
+    margin: 0 auto;
+    margin-left: -24px;
+    margin-right: -24px;
+    padding-top: 20vh;
+}
+
+.text-onboarding {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-top: 80px;
+}
+
+.onboarding-nav {
+    margin-top: auto;
+}
+
+.navigation-container {
+    display: flex;
+    justify-content: space-between;
+    margin-right: -24px;
+    /* padding-top: 50px; */
+    
+}
+
+.next-page-bttn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 142px;
+    height: 142px;
+    border-top-left-radius: 130px;
+    background-color: #3B3B3B;
+    padding-left: 35px;
+    padding-top: 15px;
+}
+
+.onboarding-next {
+    width: 80px;
+}
+
+.pill-container {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    padding-top: 71px;
+}
+
+.pills {
+    max-height: 17px;
+}
