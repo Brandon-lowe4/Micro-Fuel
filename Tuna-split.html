@@ -5,12 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Micro Fuel</title>
 
+    <script type="module" src="js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <nav>
+    <nav class="top-nav">
         <div class="nav-content">
             <a href="home.html"><img class="logo-imgs" src="assets/Images/logo-onboarding.png" alt="Logo Home"></a>
             <a href="#" class="noti-icon"><img class="logo-imgs" src="assets/Icons/notification.svg" alt="Notification Icon"></a>
@@ -164,6 +166,7 @@
                 </div>
             </div>
         </div>
+    </section>
 
     <div class="micromeal-heading">
         <img class="heading-icon" src="assets/Icons/Lunch.svg" alt="Lunch Icon">
@@ -233,7 +236,7 @@
         </div>
         <div class="micro-meal-card">
             <div class="micro-meal-container">
-                    <img class="micro-meal-img" src="assets/Images/Micro meals/Lunches/egg sandwich.png alt="Cheesy Soliders">
+                    <img class="micro-meal-img" src="assets/Images/Micro meals/Lunches/egg sandwich.png" alt="Cheesy Soliders">
                 <div class="micro-meal-content">
                     <div class="micro-meal-text">
                         <h6>Egg Sandwich</h6>
@@ -251,7 +254,7 @@
                 </div>
             </div>
         </div>
-
+    </section>
     <div class="micromeal-heading">
         <img class="heading-icon" src="assets/Icons/Dinner.svg" alt="Dinner Icon">
         <h3>Dinners</h3>
@@ -338,30 +341,183 @@
                 </div>
             </div>
         </div>
-        
     </section>
 
 
+        <h3 id="calendar-heading">Select 4 Day-Period</h3>
+        <section class="padding">
+            <section id="calendar-section" class="calendar">
+                <div class="calendar-card">
+                    <div class="calendar-content">
+                        <div class="month-scroll">
+                            <h3>July 2026</h3>
+                            <h3>August 2026</h3>
+                            <h3>September 2026</h3>
+                            <h3>October 2026</h3>
+                            <h3>November 2026</h3>
+                            <h3>December 2026</h3>
+                        </div>
+                        <div class="calendar-scroll">
+                            <div class="day-scroll">
+                                <div class="days">
+                                    <h3>SU</h3>
+                                    <h4>1</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>M</h3>
+                                    <h4>2</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>T</h3>
+                                    <h4>3</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>W</h3>
+                                    <h4>4</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>TH</h3>
+                                    <h4>5</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>F</h3>
+                                    <h4>6</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>S</h3>
+                                    <h4>7</h4>
+                                    </div>
+                                <div class="days">
+                                    <h3>SU</h3>
+                                    <h4>8</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>M</h3>
+                                    <h4>9</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>T</h3>
+                                    <h4>10</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>W</h3>
+                                    <h4>11</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>TH</h3>
+                                    <h4>12</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>F</h3>
+                                    <h4>13</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>S</h3>
+                                    <h4>14</h4>
+                                    </div>
+                                <div class="days">
+                                    <h3>SU</h3>
+                                    <h4>15</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>M</h3>
+                                    <h4>16</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>T</h3>
+                                    <h4>17</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>W</h3>
+                                    <h4>18</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>TH</h3>
+                                    <h4>19</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>F</h3>
+                                    <h4>20</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>S</h3>
+                                    <h4>21</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>SU</h3>
+                                    <h4>22</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>M</h3>
+                                    <h4>23</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>T</h3>
+                                    <h4>24</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>W</h3>
+                                    <h4>25</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>TH</h3>
+                                    <h4>26</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>F</h3>
+                                    <h4>27</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>S</h3>
+                                    <h4>28</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>SU</h3>
+                                    <h4>29</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>M</h3>
+                                    <h4>30</h4>
+                                </div>
+                                <div class="days">
+                                    <h3>T</h3>
+                                    <h4>31</h4>
+                                </div>
+                            </div>
+                        </div>
+                    <a onclick="swapSection()" class="primary-button">
+                        <h5>Confirm Dates</h5>
+                    </a> 
+                    </div>
+                </div>
+            </section>
 
-
-
+            <section id="grocery-continue-section" class="grocery-card hidden">
+                <div class="continue-card-container">
+                    <img src="assets/Icons/orange tick.svg" alt="Orange tick">
+                    <a href="grocery.html" class="primary-button">
+                        <h5>Continue to Grocery List</h5>
+                    </a>
+                </div>
+            </section>
+        </section>
     
-    <!-- <nav class="bottom-nav">
+    <nav class="bottom-nav">
         <div class="bottom-nav-buttons">   
-            <a class="active-nav" href="#">
+            <a class="active-nav" href="home.html">
                 <img src="assets/Icons/home.svg" alt="Home icon" class="bottom-nav-icons">
                 <p class="bottom-nav-p">HOME</p>
             </a>
-            <a class="not-active-nav" href="calendar.html">
+            <a class="not-active-nav" href="#">
                 <img src="assets/Icons/calendar.svg" alt="Calendar icon" class="bottom-nav-icons">
             </a>
-            <a class="not-active-nav" href="#">
+            <a class="not-active-nav" href="grocery.html">
                 <img src="assets/Icons/grocery.svg" alt="Grocery icon" class="bottom-nav-icons">
             </a>
             <a class="not-active-nav" href="#">
                 <img src="assets/Icons/account.svg" alt="Account icon" class="bottom-nav-icons">
             </a>
         </div>
-    </nav> -->
+    </nav>
 </body>
 </html>

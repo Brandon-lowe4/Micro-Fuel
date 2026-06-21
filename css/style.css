@@ -126,15 +126,7 @@ p {
 .p3 {
     font-family: 'Comfortaa';
     font-size: 14px;
-    font-weight: 500;
-    color: #545454;
-    line-height: 23px;
-}
-
-.p2 {
-    font-family: 'Comfortaa';
-    font-size: 1px;
-    font-weight: 500;
+    font-weight: 700;
     color: #545454;
     line-height: 23px;
 }
@@ -320,18 +312,22 @@ p {
     font-size: 16px;
 }
 
-.SL-button {
-    background-color: #FFAC1C;
+.SL-button button {
+    background-color: #FABE4A;
     border-radius: 15px;
     height: 58px;
     width: 382px;
     border: none;
 
-    font-family: 'Poppins';
-    font-weight: 600;
-    font-size: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
+}
 
+.SL-button h4 {
+    font-size: 32px;
 }
 
 
@@ -341,11 +337,13 @@ p {
     max-height: 70px;
 }
 
-nav {
+.top-nav {
     background-color: #EDE7B5;
     margin-left: -24px;
     margin-right: -24px;
-
+    position: fixed;
+    width: 100%;
+    z-index: 9999;
 }
 
 .nav-content {
@@ -354,7 +352,11 @@ nav {
     margin-left: 24px;
     margin-right: 24px;
     padding-top: 32px;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
+}
+
+.favorites {
+    padding-top: 136px;
 }
 
 .favorites-card {
@@ -384,7 +386,7 @@ nav {
 }
 
 hr {
-    border: 4px solid #FFAC1C;
+    border: 4px solid #FABE4A;
     width: 100%;
     border-radius: 100px;
     margin-bottom: 24px;
@@ -454,15 +456,15 @@ hr {
 .bottom-nav {
     position: fixed;
     background-color: #FEF6E1;
-    height: 75px;
+    width: 382px;
     border-radius: 100px;
     display: flex;
     flex-direction: column;
     align-items: center;
 
     bottom: 24px;
-    left: 48px;
-    right: 48px;
+    margin-right: 24px;
+
     box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
 }
 
@@ -471,6 +473,8 @@ hr {
     gap: 16px;
     margin-top: 8px;
     margin-bottom: 8px;
+    width: 100%;
+    padding-left: 16px;
 }
 
 .bottom-nav-icons {
@@ -506,6 +510,7 @@ hr {
     flex-direction: column;
     position: relative;
     gap: 16px;
+    padding-top: 136px;
 }
 
 a {
@@ -517,7 +522,7 @@ a {
     justify-content: center;
     align-items: center;
     gap: 8px;
-    background-color: #FFAC1C;
+    background-color: #FABE4A;
     width: 108px;
     height: 40px;
     border-radius: 100px;
@@ -530,7 +535,6 @@ a {
     padding-top: 64px;
     margin: 0 auto;
 }
-
 
 .stats {
     display: flex;
@@ -557,7 +561,7 @@ a {
 .ingrediants {
     margin-right: -24px;
     margin-left: -24px;
-    padding-top: ;
+    height: 100%;
 }
 
 .ingrediant-scroll {
@@ -566,6 +570,8 @@ a {
     overflow-x: scroll;
     padding-right: 32px;
     padding-left: 32px;
+    padding-top: 8px;
+    padding-bottom: 8px;
 }
 
 .ingrediant {
@@ -599,8 +605,8 @@ a {
     flex-direction: row;
     align-items: center;
     gap: 8px;
-    padding-top: 40px;
-    margin-bottom: 8px;
+    padding-top: 48px;
+    margin-bottom: 16px;
 }
 
 .micromeal-heading h3 {
@@ -617,7 +623,6 @@ a {
     background-color: #FEF6E1;
     border-radius: 25px;
     box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
-
 }
 
 .micro-meal-container {
@@ -660,4 +665,225 @@ a {
 
 .micro-meal-details h6 {
     font-size: 14px;
+}
+
+
+/* CALENDAR SECTION */
+#calendar-heading {
+    margin-top: 48px;
+}
+
+.calendar-card, .grocery-card {
+    background-color: #FEF6E1;
+    box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 25px;
+    height: 319px;
+}
+
+.calendar-content {
+    padding-top: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    margin-left: 32px;
+    margin-right: 32px;
+}
+
+.calendar-scroll {
+    background-color: #3B3B3B;
+    border-radius: 15px;
+    padding-left: 24px;
+    padding-right: 24px;
+    width: 100%;
+    height: 115px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.month-scroll {
+    height: 46px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-self: center;
+    text-align: center;
+
+    overflow-y: scroll;
+}
+
+.day-scroll {
+    display: flex;
+    gap: 48px;
+    overflow-x: scroll;
+    padding-left: 24px;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.days {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    
+}
+
+.month-scroll h3 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.days h4 {
+    font-size: 26px;
+    color: #FEF6E1;
+}
+
+.days h3 {
+    color: #FEF6E1;
+    font-size: 20px;
+}
+
+.primary-button {
+    background-color: #FABE4A;
+    width: 100%;
+    height: 46px;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
+    margin-bottom: 32px;
+}
+
+.continue-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+
+    padding-top: 48px;
+    margin-left: 32px;
+    margin-right: 32px
+}
+
+.padding {
+    padding-bottom: 114px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* GROCERY PAGE */
+.heading-card {
+    margin-bottom: 48px;
+    padding-top: 136px;
+}
+
+.grocery-mealsplit-card {
+    background-color: #3B3B3B;
+    border-radius: 25px;
+    box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.grocery-mealsplit-container {
+    margin: 16px;
+    display: flex;
+    gap: 24px;
+}
+
+.grocery-mealsplit-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+}
+
+.grocery-mealsplit-text h6 {
+    font-size: 20px;
+    color: #FEF6E1;
+}
+
+.grocery-mealsplit-text p {
+    font-size: 16px;
+    color: #FEF6E1;
+}
+
+.grocery-mealsplit-text h5 {
+    font-size: 18px;
+    color: #FEF6E1;
+}
+
+.grocery-mealsplit-container img {
+    max-height: 120px;
+}
+
+.list-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 124px;
+}
+
+.list-card {
+    width: 100%;
+    background-color: #FEF6E1;
+    border-radius: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.2);
+}
+
+.list-card-content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 24px;
+}
+
+.list-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+    width: 100%;
+}
+
+.list-image {
+    max-width: 100px;
+    height: auto;
+}
+
+.list-price {
+    display: flex;
+    justify-content: space-between;
+}
+
+.list-price img {
+    max-width: 35px;
+}
+
+.list-text h6 {
+    font-size: 20px;
+}
+
+.list-text p {
+    font-size: 16px;
+    color: #3B3B3B;
 }
