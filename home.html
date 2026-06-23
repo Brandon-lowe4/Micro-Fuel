@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Micro Fuel</title>
 
-    <script type="module" src="js/main.js" defer></script>
+    <script type="module" src="js/home.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -36,9 +36,8 @@
     <h3>Meal Splits</h3>
     <section class="meal-splits">
         <div class="left-meal-splits">
-            
-            <a href="Tuna-split.html">
-                <div class="tuna">
+            <article class="meal-card tuna">
+                <a href="Tuna-split.html">
                     <div class="add-to-calendar-bttn">
                         <img src="assets/Icons/add-to-calendar-bttn.svg" alt="Add to calendar">
                     </div>
@@ -50,13 +49,14 @@
                         </div>
                         <div class="price">
                             <h6>$17.10</h6>
-                            <img src="assets/Icons/Heart.svg" alt="Heart" class="heart">
                         </div>
                     </div>
-                </div>
-            </a>
+                </a>
+                <button class="heart" aria-label="Add Tokyo Express to favourites"><img src="assets/Icons/Heart.svg" alt="Button Heart"></button>
+            </article>
 
-            <div class="oats">
+
+            <article class="meal-card oats">
                 <a class="add-to-calendar-bttn" href="#"><img src="assets/Icons/add-to-calendar-bttn.svg" alt=""></a>
                 <div class="oats-content">
                     <img class="meal-split-home-img" src="assets/Images/oats.png" alt="oats Split">
@@ -66,14 +66,14 @@
                     </div>
                     <div class="price">
                         <h6>$17.80</h6>
-                        <img src="assets/Icons/Heart.svg" alt="Heart" class="heart">
                     </div>
                 </div>
-            </div>
+            <button class="heart" aria-label="Add Tokyo Express to favourites"><img src="assets/Icons/Heart.svg" alt="Button Heart"></button>
+            </article>
         </div>
 
         <div class="right-meal-splits">
-            <div class="beans">
+            <article class="meal-card beans">
                 <a class="add-to-calendar-bttn" href="#"><img src="assets/Icons/add-to-calendar-bttn.svg" alt=""></a>
                 <div class="beans-content">
                     <img class="meal-split-home-img" src="assets/Images/beans.png" alt="Beans Split">
@@ -83,12 +83,12 @@
                     </div>
                     <div class="price">
                         <h6>$17.80</h6>
-                        <img src="assets/Icons/Heart.svg" alt="Heart" class="heart">
                     </div>
                 </div>
-            </div>
+                <button class="heart" aria-label="Add Tokyo Express to favourites"><img src="assets/Icons/Heart.svg" alt="Button Heart"></button>
+            </article>
 
-            <div class="tofu">
+            <article class="meal-card tofu">
                 <a class="add-to-calendar-bttn" href="#"><img src="assets/Icons/add-to-calendar-bttn.svg" alt=""></a>
                 <div class="tofu-content">
                     <img class="meal-split-home-img" src="assets/Images/tofu.png" alt="tofu Split">
@@ -98,10 +98,10 @@
                     </div>
                     <div class="price">
                         <h6>$19.80</h6>
-                        <img src="assets/Icons/Heart.svg" alt="Heart" class="heart">
                     </div>
                 </div>
-            </div>
+                <button class="heart" aria-label="Add Tokyo Express to favourites"><img src="assets/Icons/Heart.svg" alt="Button Heart"></button>
+            </article>
         </div>
     </section>
     

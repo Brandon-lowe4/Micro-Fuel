@@ -408,7 +408,7 @@ hr {
     padding-top: 88px;
 }
 
-.tuna, .oats, .beans, .tofu {
+.meal-card {
     background-color: #FEF6E1;
     width: 183px;
     display: flex;
@@ -427,6 +427,16 @@ hr {
     padding-bottom: 16px;
     gap: 8px;
 }
+
+.heart {
+    border: none;
+    background: none;
+    position: absolute;
+    right: 0;
+    bottom: 10px;
+    padding-right: 15px;
+}
+
 
 .add-to-calendar-bttn{
     position: absolute;
