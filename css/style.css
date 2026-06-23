@@ -40,7 +40,7 @@
     box-sizing: border-box;
 }
 
-body {
+body, .onboarding-bg{
     background-color: #EDE7B5;
     margin: 0;
     margin-left: 24px;
@@ -49,7 +49,10 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+}
 
+.onboarding-bg {
+    background: linear-gradient(to bottom, #FEF6E1, #EDE7B5);
 }
 
 h1 {
